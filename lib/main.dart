@@ -69,7 +69,7 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => MaterialApp.router(
-    title: '哔哩哔哩',
+    title: 'Bili Air',
     debugShowCheckedModeBanner: false,
     theme: AppTheme.dark,
     routerConfig: appRouter,

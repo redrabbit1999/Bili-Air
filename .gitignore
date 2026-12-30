@@ -53,3 +53,10 @@ PROJECT_RULES.md
 
 # 本地 macOS 平台目录，不发布到 GitHub
 macos/
+
+# Android 发布签名与本地产物，禁止提交
+/android/key.properties
+*.jks
+*.keystore
+*.p12
+*.pfx

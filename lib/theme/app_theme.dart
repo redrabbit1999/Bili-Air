@@ -97,5 +97,11 @@ class AppTheme {
     textButtonTheme: TextButtonThemeData(
       style: TextButton.styleFrom(foregroundColor: AppColors.white),
     ),
+    scrollbarTheme: const ScrollbarThemeData(
+      thickness: WidgetStatePropertyAll<double>(3),
+      radius: Radius.circular(1.5),
+      crossAxisMargin: 2,
+      minThumbLength: 36,
+    ),
   );
 }
